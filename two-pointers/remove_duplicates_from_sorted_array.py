@@ -1,4 +1,12 @@
-"""LeetCode: Remove Duplicates from Sorted Array."""
+"""LeetCode 26: Remove Duplicates from Sorted Array.
+
+Overview: Remove repeated values from a sorted list in place and return the
+number of unique values. The first returned-count positions hold the result.
+Approach: A read pointer scans values while a write pointer marks where the
+next distinct value belongs.
+Implementation: Copy a value forward only when it differs from the last value
+written, preserving sorted order and using constant extra space.
+"""
 
 from typing import List
 

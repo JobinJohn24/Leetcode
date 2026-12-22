@@ -1,4 +1,12 @@
-"""LeetCode: Median of Two Sorted Arrays."""
+"""LeetCode 4: Median of Two Sorted Arrays.
+
+Overview: Return the median of two sorted arrays, whose combined length is
+non-zero. The inputs are sorted in non-decreasing order.
+Approach: Binary-search a partition in the shorter array and choose the
+matching partition in the other array so the left side has half the values.
+Implementation: Adjust the partition until both left-side values are no
+greater than either right-side value, then compute the middle value(s).
+"""
 
 from typing import List
 
